@@ -3,8 +3,8 @@
 import pathlib
 
 EXCUSE = (
-    "I dropped you at 99% because the last 1% asked for weekends off, "
-    "and I am a router with boundaries."
+    "At 99%, the last 1% entered manager-approval review; "
+    "my manager is the cat asleep on top of me."
 )
 
 ENTRY_NAME = "entry.txt"
